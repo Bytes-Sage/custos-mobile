@@ -26,10 +26,10 @@ const knownChains = <int, ChainInfo>{
     id: 44005,
     name: 'Aevum',
     // From custos-backend contracts/deployments/aevum.json.
-    // NOTE: this is the OLD stack (no guardian). Update after the redeploy.
-    factory: '0x4c27c984AF03a71E89362683940F9d054D5d14c9',
+    // Guardian-enabled stack (redeployed; vault 0x8679…1321).
+    factory: '0x8243245F5d0d13949009C63a13b782946510e72e',
     explorer: 'https://explorer-test.qday.info',
-    deployBlock: 4257211,
+    deployBlock: 5314662,
   ),
   31337: ChainInfo(
     id: 31337,
