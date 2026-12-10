@@ -6,7 +6,7 @@ The phone app for **Custos**, the trust layer for AI agent payments on the QDay 
 
 | | |
 |---|---|
-| Web dashboard | **LIVE_URL** <!-- replace with the Vercel URL --> · [repo](https://github.com/Bytes-Sage/custos-web) |
+| Web dashboard | **https://custos-web-gilt.vercel.app** · [repo](https://github.com/Bytes-Sage/custos-web) |
 | Contracts, agent, sellers | https://github.com/Bytes-Sage/custos-backend |
 | Network | QDay Aevum testnet, chain `44005` |
 
