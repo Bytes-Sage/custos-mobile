@@ -37,3 +37,11 @@ class SavedLink {
     await _storage.read(key: 'link_host'),
   );
 }
+
+/// Removes the link and the guardian key from this phone ("Unlink this phone").
+Future<void> forgetPhone() async {
+  const s = FlutterSecureStorage();
+  await s.delete(key: 'link_uri');
+  await s.delete(key: 'link_host');
+  await s.delete(key: 'guardian_private_key');
+}

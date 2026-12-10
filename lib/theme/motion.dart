@@ -161,7 +161,7 @@ class _LiveDotState extends State<LiveDot> with SingleTickerProviderStateMixin {
   @override
   Widget build(BuildContext context) {
     final c = context.c;
-    final color = widget.on ? c.ok : c.faint;
+    final color = widget.on ? c.paid : c.text3;
     return AnimatedBuilder(
       animation: _ctrl,
       builder: (context, _) {

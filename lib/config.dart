@@ -8,12 +8,15 @@ class ChainInfo {
     required this.name,
     required this.factory,
     required this.explorer,
+    required this.deployBlock,
     this.devOnly = false,
   });
 
   final int id;
   final String name;
   final String factory;
+  /// Block where the Custos contracts were deployed: never scan before it.
+  final int deployBlock;
   final String explorer;
   final bool devOnly;
 }
@@ -25,7 +28,8 @@ const knownChains = <int, ChainInfo>{
     // From custos-backend contracts/deployments/aevum.json.
     // NOTE: this is the OLD stack (no guardian). Update after the redeploy.
     factory: '0x4c27c984AF03a71E89362683940F9d054D5d14c9',
-    explorer: 'https://explorer.qday.info',
+    explorer: 'https://explorer-test.qday.info',
+    deployBlock: 4257211,
   ),
   31337: ChainInfo(
     id: 31337,
@@ -34,6 +38,7 @@ const knownChains = <int, ChainInfo>{
     // `dev-fork.sh --redeploy`, so update it then.
     factory: '0x8243245F5d0d13949009C63a13b782946510e72e',
     explorer: '',
+    deployBlock: 4798729,
     devOnly: true,
   ),
 };

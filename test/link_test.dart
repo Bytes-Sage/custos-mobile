@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:custos_mobile/chain.dart';
 import 'package:custos_mobile/config.dart';
 import 'package:custos_mobile/link_uri.dart';
@@ -25,7 +26,7 @@ void main() {
     expect(await c.chainId(), 31337);
     final owner = await c.ownerOf(forkVault);
     final vaults = await c.vaultsOf(knownChains[31337]!.factory, owner);
-    print('owner ${owner.eip55With0x}, guardian ${(await c.guardianOf(forkVault)).eip55With0x}');
+    debugPrint('owner ${owner.eip55With0x}, guardian ${(await c.guardianOf(forkVault)).eip55With0x}');
     expect(vaults.map((v) => v.eip55With0x.toLowerCase()), contains(forkVault.toLowerCase()));
     c.dispose();
   });
